@@ -6,8 +6,8 @@ class Dxmt < Formula
 
   stable do
     url "https://github.com/3Shain/dxmt.git",
-      tag:      "v0.80",
-      revision: "589adb780354b461645b29999cefaf533594ee99"
+      tag:      "v0.81",
+      revision: "ca4f7fb1865e8b5bf4e09026ed1763898b2e6709"
     on_sonoma do
       # TODO: Remove next version bump
       patch do
