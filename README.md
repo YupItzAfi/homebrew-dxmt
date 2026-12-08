@@ -11,7 +11,6 @@ brew trust yupitzafi/dxmt
 brew tap yupitzafi/dxmt
 brew install yupitzafi/dxmt/dxmt
 ```
-Or, `brew install dxmt`
 
 Currently there is no arm64 Windows DLLs provided by this formula.
 
@@ -45,7 +44,6 @@ If your wine installation supports `WINEDLLPATH_PREPEND` variable through a [pat
 | `--with-nvngx`       | Enable NVNGX                |
 | `--with-d3d12`       | Enable experimental D3D12   |
 | `--with-native-dlls` | Compile DLLs for WINEPREFIX |
-| `--with-build-airconv-for-windows` | Compile airconv for Windows |
 | `--with-dxmt-debug`  | Enable debug layers         |
 | `--with-dxmt-native` | Compile .so instead of .dll |
 
